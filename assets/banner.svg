@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="local-first AI: agents, voice, voxels">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .trace { fill: none; stroke: #b48cf2; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round;
+             stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 4.5s ease-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 900; } 55% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+    .fire { opacity: 0; animation: fire 4.5s infinite; }
+    @keyframes fire { 0%, 38% { opacity: 0; } 42%, 100% { opacity: 1; } }
+  </style>
+  <rect width="1200" height="260" rx="14" fill="#13111c"/>
+  <g stroke="#ffffff" stroke-opacity="0.035">
+    <path d="M0 52H1200M0 104H1200M0 156H1200M0 208H1200"/>
+    <path d="M100 0V260M200 0V260M300 0V260M400 0V260M500 0V260M600 0V260M700 0V260M800 0V260M900 0V260M1000 0V260M1100 0V260"/>
+  </g>
+
+  <text x="64" y="112" class="mono" font-size="40" font-weight="700" fill="#ece8f5">local-first AI</text>
+  <text x="66" y="150" class="mono" font-size="18" fill="#b48cf2">agents · voice · voxels</text>
+  <text x="66" y="196" class="mono" font-size="14" fill="#6d6680">rust · typescript · tauri · llama.cpp · three.js</text>
+
+  <!-- threshold -->
+  <line x1="600" y1="104" x2="1150" y2="104" stroke="#e7a45c" stroke-opacity="0.7" stroke-width="1.4" stroke-dasharray="6 6"/>
+  <text x="1150" y="94" class="mono" font-size="13" fill="#e7a45c" text-anchor="end">θ</text>
+
+  <!-- membrane potential -->
+  <path class="trace" d="M600 178 L660 178 C672 178 676 150 690 150 C704 150 708 178 720 178
+    L770 178 C782 178 788 136 803 136 C818 136 822 178 834 178
+    L880 178 C896 178 904 120 918 108 L930 36 L946 204 C954 218 968 186 990 180 L1150 178"/>
+
+  <g class="mono" font-size="12" fill="#6d6680">
+    <text x="690" y="140" text-anchor="middle">0.31</text>
+    <text x="803" y="126" text-anchor="middle">0.48</text>
+  </g>
+  <g class="fire mono">
+    <circle cx="930" cy="36" r="4" fill="#b48cf2"/>
+    <text x="944" y="40" font-size="12" fill="#ece8f5">0.87 → llm run</text>
+  </g>
+  <text x="1150" y="232" class="mono" font-size="12" fill="#4f4a5e" text-anchor="end">below θ: stored, 0 tokens</text>
+</svg>
